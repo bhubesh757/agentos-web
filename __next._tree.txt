@@ -1,3 +1,3 @@
-:HL["/agentos-web/_next/static/css/0573417f03879349.css","style"]
+:HL["/agentos-web/_next/static/css/cf5ccf32526b3d64.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"-MZpqjNv5BusYyaBlHu70","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"n_lqM4frrl1QUIfMv9J0a","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
